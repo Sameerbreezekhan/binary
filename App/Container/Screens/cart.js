@@ -5,7 +5,11 @@ import styles from '../Styles/cart_style';
 
 import LoadingModal from '../../Utils/LoadingModal';
 import { widthPercentageToDP as wp, heightPercentageToDP as hp } from 'react-native-responsive-screen'
+<<<<<<< HEAD
 import { HttpCallGet } from '../../Utils/Get_Api';
+=======
+
+>>>>>>> edd618e (binary)
 import { useDispatch, useSelector } from 'react-redux';
 import { useRoute } from '@react-navigation/native';
 

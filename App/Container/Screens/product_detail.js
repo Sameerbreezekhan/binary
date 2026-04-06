@@ -1,7 +1,11 @@
 import { View, Text, ScrollView, TouchableOpacity, BackHandler, Image } from 'react-native'
 import React, { useEffect, useState, useMemo, useRef } from 'react'
 
+<<<<<<< HEAD
 import styles from '../Styles/pro_detail_style'
+=======
+import styles from '../Styles/pro_detail_style';
+>>>>>>> edd618e (binary)
 
 
 
